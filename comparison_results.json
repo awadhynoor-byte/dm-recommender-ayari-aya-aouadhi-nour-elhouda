@@ -1,0 +1,87 @@
+[
+  {
+    "user_id": 1,
+    "clustering_recommendations": [
+      "Kissing Jessica Stein (2001)",
+      "Won't You Be My Neighbor? (2018)",
+      "Moonlight",
+      "Indignation (2016)",
+      "I Am Not Your Negro (2017)"
+    ],
+    "graph_recommendations": [
+      "Pretty Woman (1990)",
+      "Four Weddings and a Funeral (1994)",
+      "True Romance (1993)",
+      "Outbreak (1995)",
+      "Total Eclipse (1995)"
+    ]
+  },
+  {
+    "user_id": 10,
+    "clustering_recommendations": [
+      "Solo: A Star Wars Story (2018)",
+      "Europa Europa (Hitlerjunge Salomon) (1990)",
+      "Trinity and Sartana Are Coming (1972)",
+      "Chorus Line, A (1985)",
+      "Cinemania (2002)"
+    ],
+    "graph_recommendations": [
+      "Immortal Beloved (1994)",
+      "French Twist (Gazon maudit) (1995)",
+      "Ready to Wear (Pret-A-Porter) (1994)",
+      "Shadowlands (1993)",
+      "Fargo (1996)"
+    ]
+  },
+  {
+    "user_id": 42,
+    "clustering_recommendations": [
+      "Kissing Jessica Stein (2001)",
+      "Won't You Be My Neighbor? (2018)",
+      "Moonlight",
+      "Indignation (2016)",
+      "I Am Not Your Negro (2017)"
+    ],
+    "graph_recommendations": [
+      "Jurassic Park (1993)",
+      "Four Weddings and a Funeral (1994)",
+      "Toy Story (1995)",
+      "Total Eclipse (1995)",
+      "Dead Presidents (1995)"
+    ]
+  },
+  {
+    "user_id": 100,
+    "clustering_recommendations": [
+      "Solo: A Star Wars Story (2018)",
+      "Europa Europa (Hitlerjunge Salomon) (1990)",
+      "Trinity and Sartana Are Coming (1972)",
+      "Chorus Line, A (1985)",
+      "Cinemania (2002)"
+    ],
+    "graph_recommendations": [
+      "Jurassic Park (1993)",
+      "Toy Story (1995)",
+      "Schindler's List (1993)",
+      "Star Wars: Episode IV - A New Hope (1977)",
+      "Outbreak (1995)"
+    ]
+  },
+  {
+    "user_id": 500,
+    "clustering_recommendations": [
+      "Solo: A Star Wars Story (2018)",
+      "Europa Europa (Hitlerjunge Salomon) (1990)",
+      "Trinity and Sartana Are Coming (1972)",
+      "Chorus Line, A (1985)",
+      "Cinemania (2002)"
+    ],
+    "graph_recommendations": [
+      "Dances with Wolves (1990)",
+      "Four Weddings and a Funeral (1994)",
+      "True Romance (1993)",
+      "Schindler's List (1993)",
+      "Outbreak (1995)"
+    ]
+  }
+]
